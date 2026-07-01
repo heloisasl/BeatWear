@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Faça login na sua conta BeatWear para acompanhar pedidos, favoritos e muito mais.">
+    <title>BeatWear - Login</title>
+    <link rel="icon" href="design/original-logo-fonte-preta-fundo-branco.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Biblioteca de ícones Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="CorpoLogin">
+    <div class="login-wrapper">
+        <p class="boas-vindas">Bem-vindo ao BeatWear. Faça seu login.</p>
+
+        <div class="logo" aria-label="Logo BeatWear"></div>
+
+        <div class="login-card">
+            <form id="form-login">
+                <!-- Campo de E-mail/Usuário -->
+                <div class="input-group">
+                    <label for="email">E-mail ou Nome de Usuário</label>
+                    <div class="input-box">
+                        <i class="ph ph-user"></i>
+                        <input type="text" id="email" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+
+                <!-- Campo de Senha -->
+                <div class="input-group">
+                    <div class="label-header">
+                        <label for="senha">Senha</label>
+                        <span class="mostrar-senha" id="btn-mostrar-texto">mostrar</span>
+                    </div>
+                    <div class="input-box">
+                        <i class="ph ph-lock"></i>
+                        <input type="password" id="senha" placeholder="••••••••" required>
+                        <i class="ph ph-eye-slash icon-direita" id="btn-mostrar-icone"></i>
+                    </div>
+                </div>
+
+                <div class="opcoes-login">
+                    <a href="#" class="esqueci-senha">Esqueceu a senha?</a>
+                </div>
+
+                <button type="submit" class="btn-entrar">ENTRAR</button>
+            </form>
+        </div>
+
+        <p class="cadastro-texto">Não tem uma conta? <a href="#">Cadastre-se gratuitamente.</a></p>
+        
+        <footer class="rodape-login">
+            © 2024 BeatWear Inc. Todos os direitos reservados.
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

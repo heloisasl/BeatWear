@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Monte e ouça sua playlist favorita enquanto explora o catálogo BeatWear.">
+    <title>BeatWear - Minha Playlist</title>
+    <link rel="icon" href="design/original-logo-fonte-preta-fundo-branco.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="ProfileGeral">
+                    <div class="user-profile">
+                        <img src="img/perfil-igor-filipi.png" alt="Foto de Perfil">
+                    </div>
+                    <div class="header-profile">
+                        <a href="perfil.html">Igor Filipi</a>
+                    </div>
+                </div>
+                <div class="logogeral">
+                    <a href="index.html"><img src="design/transparente-logomarca-horizontal-fonte-branca.png"
+                            alt="Logomarca"></a>
+                </div>
+                <div class="header-icons">
+                    <a href="#" id="icone-carrinho" aria-label="Carrinho"><i class="ph ph-shopping-cart"></i></a>
+                    <a href="perfil.html" aria-label="Perfil de Usuário"><i class="ph ph-user"></i></a>
+                    <a href="desejo.html" aria-label="Lista de Desejos"><i class="ph ph-heart"></i></a>
+                    <a href="#" id="icone-playlist" aria-label="Playlist"><i class="ph ph-headset"></i></a>
+                    <a href="#" aria-label="Idioma"><i class="ph ph-globe"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="parte_titulos">
+            <h1 class="titulo_desejos">PLAYLIST</h1>
+            <button class="btn-desejo" onclick="window.location.href='index.html'">Voltar</button>
+        </div>
+
+    <main class="playlist-page-container"> 
+        <p>Cole o link da sua playlist do <b>Spotify</b> ou <b>Deezer</b> abaixo:</p>
+
+        <div class="playlist-input-group"> 
+            <input id="playlistInput" type="text" placeholder="http://open.spotify.com/playlist/...">
+            <button id="addPlaylistBtn">Adicionar Playlist</button>
+        </div>
+
+        <div id="playlistContainer" class="playlist-container"></div>
+
+        <div class="qr-section" style="margin-top: 50px; text-align: center; border-top: 1px solid #ccc; padding-top: 30px;">
+            <h2>Ouça a Trilha Sonora Oficial BeatWear</h2>
+            <p>Aponte a câmera para detectar todas as músicas que inspiram o site!</p>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M" alt="QR Code Playlist Oficial" style="border-radius: 15px; border: 2px solid var(--logo-color); padding: 10px; background: white; margin-top: 15px;">
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>beatwearstore@gmail.com</p>
+        <p>(34) 99999-9999</p>
+        <p>© copyright BEATWEAR 2025</p>
+    </footer>
+
+    <div id="overlay" class="hidden"></div>
+    <aside id="carrinho-lateral" class="hidden">
+        <div class="carrinho-header">
+            <h3>Minhas Compras</h3>
+            <button id="fechar-carrinho" aria-label="Fechar carrinho">X</button>
+        </div>
+        <div class="carrinho-body"></div>
+        <div class="carrinho-footer">
+            <a href="provador.html" id="btn-link-provador" class="btn-provador-carrinho" style="display: none;">PROVADOR</a>
+            <div class="subtotal-info"></div>
+            <div class="frete-info">
+                <p>MEIOS DE ENVIO</p>
+                <div class="cep-input">
+                    <input type="text" placeholder="Seu CEP">
+                    <button>CALCULAR</button>
+                </div>
+                <a href="#" class="nao-sei-cep">Não sabe o CEP?</a>
+            </div>
+            <a href="carrinho.html" class="btn-finalizar">FINALIZAR COMPRA</a>
+            <a href="#" id="continuar-comprando">Continuar comprando</a>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+    <script src="playlist.js"></script>
+</body>
+</html>

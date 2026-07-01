@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BeatWear - Roupas e acessórios inspirados nos seus artistas e músicas favoritas. Onde a música encontra a moda.">
+    <title>BeatWear</title>
+    <link rel="icon" href="design/original-logo-fonte-preta-fundo-branco.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="CorpoHome">
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-top">
+                
+
+                <div class="logogeral">
+                    <a href="index.html">
+                        <img src="design/transparente-logomarca-horizontal-fonte-branca.png" alt="Logomarca" class="logo-header">
+                    </a>
+                </div>
+
+                <div class="search-bar">
+                    <input type="text" id="input-busca" placeholder="Pesquise por música, peça, roupas..." aria-label="Pesquisar produtos">
+                    <button id="btn-busca"><i class="ph ph-magnifying-glass"></i></button>
+                </div>
+
+                <div class="header-icons">
+                    <a href="#" id="icone-carrinho" aria-label="Carrinho"><i class="ph ph-shopping-cart"></i></a>
+                    <a href="login.html" aria-label="Perfil de Usuário"><i class="ph ph-user"></i></a>
+                    <a href="desejo.html" aria-label="Lista de Desejos"><i class="ph ph-heart"></i></a>
+                    <a href="#" id="icone-playlist" aria-label="Playlist"><i class="ph ph-headset"></i></a>
+
+                    <div class="moeda-wrapper" id="moeda-wrapper">
+                        <a href="#" id="icone-moeda" aria-label="Moeda">
+                            <i class="ph ph-globe"></i>
+                        </a>
+                        <ul class="moeda-dropdown" id="moeda-dropdown">
+                            <li><a href="#" data-moeda="BRL" data-simbolo="R$">🇧🇷 Real (BRL)</a></li>
+                            <li><a href="#" data-moeda="USD" data-simbolo="$">🇺🇸 Dólar (USD)</a></li>
+                            <li><a href="#" data-moeda="EUR" data-simbolo="€">🇪🇺 Euro (EUR)</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li class="dropdown">
+                        <a href="#" class="palavra-trigger">Acessórios</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Anéis</a></li>
+                            <li><a href="#">Colar</a></li>
+                            <li><a href="#">Pulseira</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Blusas</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Manga Curta</a></li>
+                            <li><a href="#">Manga Longa</a></li>
+                            <li><a href="#">Regatas</a></li>
+                            <li><a href="#">Moletom</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Calças</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Calça Baggy</a></li>
+                            <li><a href="#">Calça Reta</a></li>
+                            <li><a href="#">Calça Cargo</a></li>
+                            <li><a href="#">Calça Slim</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Tênis</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Tênis Casual</a></li>
+                            <li><a href="#">Tênis Cano Alto</a></li>
+                            <li><a href="#">Tenis Streetwear</a></li>
+                            <li><a href="#">Chunky Sneakers</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Cantores</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Hary Styles</a></li>
+                            <li><a href="#">Shawn Mendes</a></li>
+                            <li><a href="#">One Direction</a></li>
+                            <li><a href="#">Jonas Brothers</a></li>
+                            <li><a href="#">Justin Bieber</a></li>
+                            <li><a href="#">Charli Brown Jr</a></li>
+                            <li><a href="#">Benson Boone</a></li>
+                            <li><a href="#">7 Minutoz</a></li>
+                            <li><a href="#">Enygma</a></li>
+                            <li><a href="#">Chrono</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <div class="hero-content-wrapper">
+                <div class="hero-image">
+                    <img src="img/camiseta-harry-styles.png" alt="Camiseta em destaque">
+                </div>
+                <div class="hero-content">
+                    <h1>CAMISETA HARRY STYLES</h1>
+                    <h2>FINE LINE</h2>
+                    <p>Compre suas roupas de acordo com os cantores que você tanto gosta, mas também pode ser da música
+                        ou apenas do estilo de sua preferência. ESCOLHA COMO QUISER!!!</p>
+                    <button class="btn-main">SAIBA +</button>
+                    <div class="user-avatars">
+                        <img src="img/harry-styles.jpg" alt="Avatar do artista">
+                    </div>
+                </div>
+            </div>
+            <button class="arrow left"><i class="ph ph-caret-left"></i></button>
+            <button class="arrow right"><i class="ph ph-caret-right"></i></button>
+        </section>
+
+        <section class="categories-section">
+            <div class="category-item">
+                <div class="category-image-wrapper"><img src="img/acessorios.jpg" alt="Acessórios"></div>
+                <span>Acessórios</span>
+            </div>
+            <div class="category-item">
+                <div class="category-image-wrapper"><img src="img/calcas.jpg" alt="Calças"></div>
+                <span>Calças</span>
+            </div>
+            <div class="category-item">
+                <div class="category-image-wrapper"><img src="img/blusa-one-direction.jpg" alt="Blusas"></div>
+                <span>Blusas</span>
+            </div>
+            <div class="category-item">
+                <div class="category-image-wrapper"><img src="img/tenis-streetwear.jpg" alt="Tênis"></div>
+                <span>Tênis</span>
+            </div>
+            <div class="category-item">
+                <div class="category-image-wrapper"><img src="img/one-direction.jpg" alt="Cantores"></div>
+                <span>Cantores</span>
+            </div>
+        </section>
+
+        <section class="product-grid">
+            <div class="product-card">
+                <img src="img/calca-baggy.jpg" alt="Calça Jeans Baggy">
+                <div class="discount-badge">-7%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Calça Jeans Baggy Masculino</h3>
+                <p class="noprice">R$107,52</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/camiseta-shawn-mendes.png" alt="Camiseta Shawn Mendes">
+                <div class="discount-badge">-8%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Camiseta Shawn Mendes</h3>
+                <p class="noprice">R$108,68</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/oculos-vintage.jpg" alt="Óculos Vintage">
+                <div class="discount-badge">-5%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Óculos Vintage</h3>
+                <p class="noprice">R$105,25</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/moletom-charlie-brown-jr.png" alt="Moletom Chorão Brown Jr">
+                <div class="discount-badge">-2%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Moletom Chorão Brown Jr</h3>
+                <p class="noprice">R$102,03</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/pulseira.jpg" alt="Pulseira de Prata">
+                <div class="discount-badge">-25%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Pulseira de Prata 950</h3>
+                <p class="noprice">R$133,32</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/camiseta-one-direction.jpg" alt="Blusa One Direction">
+                <div class="discount-badge">-6%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Blusa One Direction</h3>
+                <p class="noprice">R$106,37</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/tenis-vans-knu.jpg" alt="Vans KNU School">
+                <div class="discount-badge">-8%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Vans KNU School</h3>
+                <p class="noprice">R$108,68</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/calca-jeans-baggy-feminina.jpg" alt="Calça Baggy Jeans Feminino">
+                <div class="discount-badge">-15%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Calça Baggy Jeans Feminino</h3>
+                <p class="noprice">R$117,64</p>
+                <p class="price">R$99,99</p>
+                <p class="pricedesc">2x de R$16,00 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/modelo-4-2.webp" alt="Camiseta Chrono Guzma">
+                <div class="discount-badge">-7%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Camiseta Preta Manga Longa (Chrono) Música: Guzma, Segundo Lugar</h3>
+                <p class="noprice">R$128,30</p>
+                <p class="price">R$119,90</p>
+                <p class="pricedesc">6x de R$19,89 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/modelo-4-1.webp" alt="Camiseta Chrono Gato de Schroedinger">
+                <div class="discount-badge">-7%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Camiseta Preta (Oversized) 'Chrono' verso Música: Gato de Schroedinger</h3>
+                <p class="noprice">R$128,30</p>
+                <p class="price">R$119,90</p>
+                <p class="pricedesc">6x de R$19,89 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/modelo-4.webp" alt="Camiseta Chrono Dorian Gray">
+                <div class="discount-badge">-20%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Camiseta Preta 'Chrono' verso Música: Dorian Gray</h3>
+                <p class="noprice">R$99,90</p>
+                <p class="price">R$79,90</p>
+                <p class="pricedesc">6x de R$13,32 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="img/alex-warren-camiseta.png" alt="Blusa Alex Warren">
+                <div class="discount-badge">-5,8%</div>
+                <button class="add-to-wishlist-btn" aria-label="Adicionar aos Desejos"><i class="ph ph-heart"></i></button>
+                <h3>Blusa Alex Warren - Ordinary</h3>
+                <p class="noprice">R$108,40</p>
+                <p class="price">R$99,90</p>
+                <p class="pricedesc">5x de R$19,98 sem juros</p>
+                <button class="add-to-cart-btn" aria-label="Adicionar ao carrinho"><i class="ph ph-shopping-cart-simple"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>beatwearstore@gmail.com</p>
+        <p>(34) 99999-9999</p>
+        <p>© copyright BEATWEAR 2025</p>
+    </footer>
+
+    <div id="overlay" class="hidden"></div>
+
+    <aside id="carrinho-lateral" class="hidden">
+        <div class="carrinho-header">
+            <h3>Minhas Compras</h3>
+            <button id="fechar-carrinho" aria-label="Fechar carrinho">X</button>
+        </div>
+        <div class="carrinho-body"></div>
+        <div class="carrinho-footer">
+            <a href="provador.html" id="btn-link-provador" class="btn-provador-carrinho" style="display: none;">PROVADOR</a>
+            <div class="subtotal-info"></div>
+            <div class="frete-info">
+                <p>MEIOS DE ENVIO</p>
+                <div class="cep-input">
+                    <input type="text" placeholder="Seu CEP">
+                    <button>CALCULAR</button>
+                </div>
+                <a href="#" class="nao-sei-cep">Não sabe o CEP?</a>
+            </div>
+            <a href="carrinho.html" class="btn-finalizar">FINALIZAR COMPRA</a>
+            <a href="#" id="continuar-comprando">Continuar comprando</a>
+        </div>
+    </aside>
+
+    <div id="playlist-overlay" class="hidden"></div>
+    <aside id="playlist-lateral" class="hidden">
+        <div class="playlist-header">
+            <h3>Sua Playlist</h3>
+            <button id="fechar-playlist" aria-label="Fechar playlist">X</button>
+        </div>
+        <div class="playlist-body">
+            <p>Cole o link do Spotify ou Deezer:</p>
+            <div class="playlist-input-group">
+                <input id="playlistInputModal" type="text" placeholder="https://...">
+                <button id="addPlaylistBtnModal">Adicionar</button>
+            </div>
+            <div id="playlistContainerModal"></div>
+            <a href="playlist.html" class="btn-ver-playlist">Ver em Tela Cheia</a>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+    <script src="playlist.js"></script>
+</body>
+
+</html>
